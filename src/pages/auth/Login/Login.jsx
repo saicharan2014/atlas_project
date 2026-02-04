@@ -36,7 +36,7 @@ export default function Login() {
             loginSuccess({
               token,
               role,
-            })
+            }),
           );
           console.log("AFTER DISPATCH", store.getState().auth);
           toast.success(`Welcome ${role} ✅`);
@@ -53,21 +53,29 @@ export default function Login() {
     authenticate();
   };
 
-
   return (
     <div className="login-form h-100 d-flex justify-content-center align-items-center">
-      <AuthFormUI title="Login" loading={loading} onSubmit={handleSubmit} buttonText="Login" loadingText="Logging in..."
+      <AuthFormUI
+        title="Login"
+        loading={loading}
+        onSubmit={handleSubmit}
+        buttonText="Login"
+        loadingText="Logging in..."
         inputs={[
           {
             type: "email",
             placeholder: "Enter email",
             value: email,
+            id: "email",
+            name: "email",
             onChange: (e) => setEmail(e.target.value),
           },
           {
             type: "password",
             placeholder: "Enter password",
             value: password,
+            id: "password",
+            name: "password",
             onChange: (e) => setPassword(e.target.value),
           },
         ]}
