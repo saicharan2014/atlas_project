@@ -1,0 +1,19 @@
+@use 'variables' as *;
+
+
+/* The Loop: Generates .bg-edy-pink, .bg-edy-lime, etc. */
+@each $name, $value in $edy-colors {
+  .bg-edy-#{$name} {
+    background-color: #{$value} !important;
+
+    /* Generate opacity variants if needed */
+    &-50 {
+      background-color: rgba(var(--rgb-#{$name}), 0.5) !important;
+    }
+  }
+
+  /* Bonus: Generate text color classes too while we're at it */
+  .text-edy-#{$name} {
+    color: #{$value} !important;
+  }
+}

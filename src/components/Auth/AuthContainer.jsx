@@ -1,11 +1,12 @@
 export default function AuthContainer({ title, children }) {
   return (
-    <div className="bg-white p-10 rounded-xl shadow-lg w-full max-w-md">
-      <div className="flex flex-col items-center mb-8">
-        <h2 className="text-3xl font-bold text-center">{title}</h2>
+    <div className="d-flex justify-content-center align-items-center h-100 w-100 p-5">
+      <div className="d-flex flex-column w-100 p-5 ">
+        <div className="mb-4">
+          <h2 className="text-center fw-bold">{title}</h2>
+        </div>
+        {children}
       </div>
-
-      {children}
     </div>
   );
 }
