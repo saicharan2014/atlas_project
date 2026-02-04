@@ -1,1 +1,42 @@
-@import "tailwindcss";
+/* @import "tailwindcss"; */
+
+:root {
+  /* --- RAW RGB DATA --- */
+  --rgb-pink:       255, 165, 229; /* #ffa5e5 */
+  --rgb-lime:       203, 228, 72;  /* #cbe448 */
+  --rgb-purple:     161, 80, 239;  /* #a150ef */
+  --rgb-red:        221, 67, 86;   /* #dd4356 */
+  --rgb-skyblue:    102, 203, 255; /* #66cbff */
+  --rgb-blue:       46, 59, 237;   /* #2e3bed */
+  --rgb-orange:     254, 112, 38;  /* #fe7026 */
+  --rgb-yellow:     255, 182, 0;   /* #ffb600 */
+  --rgb-green:      99, 204, 120;  /* #63cc78 */
+  --rgb-white:      255, 255, 255;
+
+  /* --- Mapped Colors --- */
+  --edy-pink:       rgb(var(--rgb-pink));
+  --edy-lime:       rgb(var(--rgb-lime));
+  --edy-purple:     rgb(var(--rgb-purple));
+  --edy-red:        rgb(var(--rgb-red));
+  --edy-skyblue:    rgb(var(--rgb-skyblue));
+  --edy-blue:       rgb(var(--rgb-blue));
+  --edy-orange:     rgb(var(--rgb-orange));
+  --edy-yellow:     rgb(var(--rgb-yellow));
+  --edy-green:      rgb(var(--rgb-green));
+  --edy-white:      rgb(var(--rgb-white));
+
+}
+
+*, body, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box !important;
+  font-family: ff-chambers-sans-web, sans-serif !important;
+}
+
+
+.login-form form{
+  display: flex;
+  flex-direction: column;
+  
+}

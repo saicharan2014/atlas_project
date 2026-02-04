@@ -23,12 +23,7 @@ export default function AuthFormUI({
             value={input.value}
             onChange={input.onChange}
             disabled={loading}
-            className="
-              w-full border border-gray-300 rounded-lg
-              px-4 py-3 mb-5
-              focus:outline-none focus:ring-2 focus:ring-blue-500
-              disabled:bg-gray-100
-            "
+            className="border border-black p-3 mb-2 w-100 rounded-3"
           />
         ))}
 
@@ -49,10 +44,9 @@ export default function AuthFormUI({
           className={`
             w-full mt-6 py-3 rounded-lg text-lg font-medium
             text-white transition
-            ${
-              loading
-                ? "bg-blue-400 cursor-not-allowed"
-                : "bg-blue-600 hover:bg-blue-700"
+            ${loading
+              ? "bg-blue-400 cursor-not-allowed"
+              : "bg-blue-600 hover:bg-blue-700"
             }
           `}
         >

@@ -1,0 +1,39 @@
+:root {
+  /* --- RAW RGB DATA --- */
+  --rgb-pink: 255, 165, 229;
+  --rgb-lime: 203, 228, 72;
+  --rgb-purple: 161, 80, 239;
+  --rgb-red: 221, 67, 86;
+  --rgb-skyblue: 102, 203, 255;
+  --rgb-blue: 46, 59, 237;
+  --rgb-orange: 254, 112, 38;
+  --rgb-yellow: 255, 182, 0;
+  --rgb-green: 99, 204, 120;
+  --rgb-white: 255, 255, 255;
+
+  /* --- Mapped Colors --- */
+  --edy-pink: rgb(var(--rgb-pink));
+  --edy-lime: rgb(var(--rgb-lime));
+  --edy-purple: rgb(var(--rgb-purple));
+  --edy-red: rgb(var(--rgb-red));
+  --edy-skyblue: rgb(var(--rgb-skyblue));
+  --edy-blue: rgb(var(--rgb-blue));
+  --edy-orange: rgb(var(--rgb-orange));
+  --edy-yellow: rgb(var(--rgb-yellow));
+  --edy-green: rgb(var(--rgb-green));
+  --edy-white: rgb(var(--rgb-white));
+}
+
+// Sass Map for our automation loop
+$edy-colors: (
+  "pink": var(--edy-pink),
+  "lime": var(--edy-lime),
+  "purple": var(--edy-purple),
+  "red": var(--edy-red),
+  "skyblue": var(--edy-skyblue),
+  "blue": var(--edy-blue),
+  "orange": var(--edy-orange),
+  "yellow": var(--edy-yellow),
+  "green": var(--edy-green),
+  "white": var(--edy-white)
+);
